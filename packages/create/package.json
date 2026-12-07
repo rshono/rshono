@@ -52,7 +52,7 @@
   "devDependencies": {
     "@clack/prompts": "^1.9.0",
     "@rspack/core": "2.2.8",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@rshono/core": "workspace:*",
     "typescript": "^7.0.2"
   }
