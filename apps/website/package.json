@@ -30,12 +30,12 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
     "@types/markdown-it": "^14.2.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/react": "^19.2.18",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.34",
     "postcss-loader": "^8.2.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "wrangler": "^4.166.0"
+    "wrangler": "^4.171.0"
   }
 }
