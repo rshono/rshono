@@ -42,8 +42,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/core
       hono:
-        specifier: ^4.13.23
-        version: 4.13.23
+        specifier: ^5.0.4
+        version: 5.0.4
       react:
         specifier: 19.2.8
         version: 19.2.8
@@ -82,8 +82,8 @@ importers:
         specifier: ^4.0.3
         version: 4.0.3
       hono:
-        specifier: ^4.13.23
-        version: 4.13.23
+        specifier: ^5.0.4
+        version: 5.0.4
       markdown-it:
         specifier: ^15.0.3
         version: 15.0.3
@@ -134,7 +134,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^2.1.11
-        version: 2.1.11(hono@4.13.23)
+        version: 2.1.11(hono@5.0.4)
       '@rspack/core':
         specifier: 2.2.8
         version: 2.2.8
@@ -161,8 +161,8 @@ importers:
         specifier: ^19.2.5
         version: 19.2.5(@types/react@19.2.18)
       hono:
-        specifier: ^4.13.23
-        version: 4.13.23
+        specifier: ^5.0.4
+        version: 5.0.4
       react:
         specifier: 19.2.8
         version: 19.2.8
@@ -187,8 +187,8 @@ importers:
         specifier: workspace:*
         version: link:../../..
       hono:
-        specifier: ^4.13.23
-        version: 4.13.23
+        specifier: ^5.0.4
+        version: 5.0.4
       react:
         specifier: 19.2.8
         version: 19.2.8
@@ -202,8 +202,8 @@ importers:
         specifier: workspace:*
         version: link:../../..
       hono:
-        specifier: ^4.13.23
-        version: 4.13.23
+        specifier: ^5.0.4
+        version: 5.0.4
       react:
         specifier: 19.2.8
         version: 19.2.8
@@ -1689,9 +1689,9 @@ packages:
   hermes-parser@0.25.1:
     resolution: {integrity: sha512-6pEjquH3rqaI6cYAXYPcz9MS4rY6R4ngRgrgfDshRptUZIc3lw0MCIJIGDj9++mfySOuPTHB4nrSW99BCvOPIA==}
 
-  hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.4:
+    resolution: {integrity: sha512-W/f29eDpgufXaNC7fciTRv5kWzK8clsJ5a6iK2qqqFA/z+t+Px7XkzV57TTwwOPLZEi2eCzYBEePyJ/vHQQ4nQ==}
+    engines: {node: '>=22.12.0'}
 
   hookified@1.15.1:
     resolution: {integrity: sha512-MvG/clsADq1GPM2KGo2nyfaWVyn9naPiXrqIe4jYjXNZQt238kWyOGrsyc/DmRAQ+Re6yeo6yX/yoNCG5KAEVg==}
@@ -2615,9 +2615,9 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@hono/node-server@2.1.11(hono@4.13.23)':
+  '@hono/node-server@2.1.11(hono@5.0.4)':
     dependencies:
-      hono: 4.13.23
+      hono: 5.0.4
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -3630,7 +3630,7 @@ snapshots:
     dependencies:
       hermes-estree: 0.25.1
 
-  hono@4.13.23: {}
+  hono@5.0.4: {}
 
   hookified@1.15.1: {}
 
